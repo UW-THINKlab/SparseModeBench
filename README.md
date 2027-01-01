@@ -46,10 +46,6 @@ To run only some experiments, add their names, for example `bash scripts/run_all
 | `transfer` | Train on dense GeoLife, test on the `timing` data |
 | `rmove` | Train and test on rMove, and transfer from dense GeoLife to rMove |
 
-Each run saves its predictions and scores. Scores are given by window and by trip. The paper uses scores by trip
-for `fixed` and scores by window for the other experiments. Scores can differ slightly from the paper because of
-the GPU, the PyTorch version and GeoLife points with the same time.
-
 To try the code without the real data, use a small artificial dataset:
 
 ```bash
