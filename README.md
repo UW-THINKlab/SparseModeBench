@@ -38,13 +38,13 @@ python scripts/summarize.py outputs --out outputs/summary.csv # collect the scor
 To run only some experiments, add their names, for example `bash scripts/run_all.sh dense fixed`.
 `fixed`, `timing` and `transfer` use the output of the steps above them, and `rmove` uses the output of `dense`.
 
-| Name | Experiment | Trips | Repeats |
-|---|---|---|---|
-| `dense` | Dense GeoLife | 9,347 | 1 |
-| `fixed` | Fixed-interval downsampling, 5 to 300 seconds | 4,627 | 1 |
-| `timing` | Spectus-like, Uniform and Clustered | about 8,500 | 30 |
-| `transfer` | Train on dense GeoLife, test on the `timing` data | about 8,500 | 30 |
-| `rmove` | Train and test on rMove, and transfer from dense GeoLife to rMove | 34,012 | 1 |
+| Name | Experiment |
+|---|---|
+| `dense` | Dense GeoLife |
+| `fixed` | Fixed-interval downsampling, 5 to 300 seconds |
+| `timing` | Spectus-like, Uniform and Clustered |
+| `transfer` | Train on dense GeoLife, test on the `timing` data |
+| `rmove` | Train and test on rMove, and transfer from dense GeoLife to rMove |
 
 Each run saves its predictions and scores. Scores are given by window and by trip. The paper uses scores by trip
 for `fixed` and scores by window for the other experiments. Scores can differ slightly from the paper because of
