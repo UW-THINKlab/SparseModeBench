@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+/input/geolife/
+/data/
+/outputs/
+*.pth
+*.joblib
+/toy/
+.DS_Store
